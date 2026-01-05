@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hey there👋
+
+I'm Himani Isai, a software engineering student.
+
+I mostly work on frontend stuff
+
+This is a fresh profile where I'll be uploading smaller projects, experiments and things I'm currently working on.
+Everything here will be built from scratch.
 
 <!--
 **himani-isai/himani-isai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
